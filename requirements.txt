@@ -1,6 +1,0 @@
-opencv-python
-mediapipe
-numpy
-Pillow
-# Also needed on Raspberry Pi OS (install with apt, not pip):
-#   sudo apt install python3-picamera2 python3-tk
