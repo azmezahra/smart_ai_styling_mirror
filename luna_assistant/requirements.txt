@@ -1,0 +1,8 @@
+sounddevice
+soundfile
+pvporcupine
+pyaudio
+requests
+groq
+gTTS
+pytz
